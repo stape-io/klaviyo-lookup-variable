@@ -111,7 +111,7 @@ if (data.output === 'email' && data.skipApiCallForKnownEmail && userProvidedVali
   return toLowerCaseIfDefined(data.userProvidedEmail).trim();
 }
 
-const API_VERSION = '2026-07-15';
+const API_VERSION = '2026-10-15';
 const _kx = parseKx();
 
 if (!_kx) return undefined;
@@ -431,7 +431,7 @@ scenarios:
         headers: {
           Authorization: 'Klaviyo-API-Key pk_test_123',
           accept: 'application/json',
-          revision: '2026-07-15'
+          revision: '2026-10-15'
         },
         timeout: 3000
       });
@@ -628,6 +628,9 @@ setup: |-
 
 
 ___NOTES___
+
+2026-12-21 - Change Notes:
+  - Update Klaviyo API version to 2026-10-15.
 
 2026-09-24 - Change Notes:
   - Add "Skip API call for known email" option: when Output is Email, this is checked, and the provided Email Address is valid, the variable returns it (trimmed and lowercased) immediately, skipping identifier detection, cache and the API call.
