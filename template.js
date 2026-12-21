@@ -18,7 +18,7 @@ if (data.output === 'email' && data.skipApiCallForKnownEmail && userProvidedVali
   return toLowerCaseIfDefined(data.userProvidedEmail).trim();
 }
 
-const API_VERSION = '2026-07-15';
+const API_VERSION = '2026-10-15';
 const _kx = parseKx();
 
 if (!_kx) return undefined;
